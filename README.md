@@ -19,9 +19,8 @@ I work at **Tata Communications** in Mumbai, in Media Enabled Services. I analys
 |---|---|---|
 | Mar 2024 – present | Lead – Media Enabled Services; Assistant Manager – Media Enabled Services (2026) | Tata Communications Limited |
 | Feb 2022 – Jun 2023 | Senior Software Engineer – DevOps Engineer | G6 Technology Services India LLP |
-| Sep 2020 – Feb 2022 | Software Engineer / Founder | Domain Industries |
+| Apr 2016 – Feb 2022 | Software Engineer / Founder | Domain Industries (sub-brand: Asia Themes) |
 | Nov 2017 – Aug 2020 | Software Engineer | Value Haat |
-| Apr 2016 – Oct 2017 | Software Engineer / Founder | Domain Industries |
 
 ## 🎓 Education
 
