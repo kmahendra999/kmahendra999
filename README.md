@@ -10,7 +10,6 @@ I work at **Tata Communications** in Mumbai, in Media Enabled Services. I analys
 - **Speech-to-text with OpenAI Whisper**: automated transcription, translation and timestamping of media.
 - **Microservices**: service design, API specifications, data flows, code reviews and release management.
 - **Delivery and reliability**: CI/CD with Docker, Ansible and AWX for multi-region releases, high availability and cross-region database failover.
-- **[mediafabrix.com](https://mediafabrix.com)**: a media asset platform I deployed in 2026. Clients upload their media assets and run workflows set up for each client.
 - **Dev-Deploy**: my IIM Mumbai group project, a managed SaaS marketplace.
 
 ## 💼 Experience
