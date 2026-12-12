@@ -10,7 +10,7 @@ I work at **Tata Communications** in Mumbai, in Media Enabled Services. I analys
 - **Speech-to-text with OpenAI Whisper**: automated transcription, translation and timestamping of media.
 - **Microservices**: service design, API specifications, data flows, code reviews and release management.
 - **Delivery and reliability**: CI/CD with Docker, Ansible and AWX for multi-region releases, high availability and cross-region database failover.
-- **Dev-Deploy**: my IIM Mumbai group project, a managed SaaS marketplace.
+- **Diversity and inclusion in Indian companies**: my IIM Mumbai MBA group project, an employee-perception study comparing 7 global and 8 Indian companies (Phase 1, Oct 2026).
 
 ## 💼 Experience
 
